@@ -13,7 +13,7 @@ paginate_path: "/patoHackventuras/page:num/"
 plugins:
   - jemoji
   - jekyll-sitemap
-  - jekyll-paginate   # añade este plugin
+  - jekyll-paginate
 
 # Navegación (la usaremos en la sidebar)
 nav_exclude:
