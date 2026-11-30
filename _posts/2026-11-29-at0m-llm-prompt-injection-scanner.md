@@ -1,5 +1,5 @@
 ---
-title: at0m: Escáner de Inyección de Prompts LLM con Burp Suite
+title: at0m - Escáner de Inyección de Prompts LLM con Burp Suite
 tags: [writeup, hackthebox,]
 style: border
 color: success
