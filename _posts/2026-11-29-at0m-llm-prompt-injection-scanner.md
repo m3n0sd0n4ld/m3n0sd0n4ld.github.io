@@ -1,6 +1,6 @@
 ---
 title: at0m - Escáner de Inyección de Prompts LLM con Burp Suite
-tags: [writeup, hackthebox,]
+tags: [LLM, Security, BurpSuite, PromptInjection, AI, OWASP]
 style: border
 color: success
 description: ""
