@@ -4,13 +4,12 @@ tags: [writeup, hackthebox,]
 style: border
 color: success
 description: ""
-image: ""
+image: "../assets/img/at0m-llm-prompt-injection-scanner/logo_at0m.jpeg"
 ---
 
 ![logo](../assets/img/at0m-llm-prompt-injection-scanner/logo_at0m.jpeg)
 
 # at0m: Escáner de Inyección de Prompts LLM con Burp Suite
-
 ## at0m: IA vs IA. Mi intento de crear el "Swiss Army Knife" para seguridad en LLMs
 Si llevas un tiempo peleándote con la seguridad de modelos de lenguaje (LLMs), seguro que has llegado al mismo punto que yo: la frustración.
 
