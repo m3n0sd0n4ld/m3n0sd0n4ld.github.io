@@ -51,10 +51,11 @@ weight: 3
 
 ## 🛠️ Mickey-Herramientas
 
-1. **[uCVE](https://github.com/m3n0sd0n4ld/uCVE):** Herramienta escrita en GO que permite extraer CVE's relacionados con un determinado software y versión, obteniendo un informe en formato HTML con el resultado y/o exportándolo al informe de pentesting.
-2. **[GooFuzz](https://github.com/m3n0sd0n4ld/GooFuzz):** Herramienta para realizar fuzzing con un enfoque OSINT, consiguiendo enumerar directorios, archivos, subdominios o parámetros sin dejar evidencias en el servidor del objetivo y mediante búsquedas avanzadas en Google (Google Dorking).
-3. **[uDork](https://github.com/m3n0sd0n4ld/uDork):** Script escrito en Bash Scripting que utiliza técnicas avanzadas de búsqueda en Google para obtener información sensible en archivos o directorios, encontrar dispositivos IoT, detectar versiones de aplicaciones web... *(Descontinuada)*.
-4. **[uNominaCracker](https://github.com/m3n0sd0n4ld/uNominaCracker):** Se trata de un script escrito en Python que realiza fuerza bruta en los ficheros ZIP con nóminas de los trabajadores mediante el uso de su DNI.
+1. **[at0m](https://github.com/m3n0sd0n4ld/at0m):** Escáner automatizado de inyección de prompts y vulnerabilidades en modelos de lenguaje grande (LLM), integrado con Burp Suite y una extensión para el navegador, que auto-genera prompts para detectar las 10 principales vulnerabilidades de los LLM según OWASP.
+2. **[uCVE](https://github.com/m3n0sd0n4ld/uCVE):** Herramienta escrita en GO que permite extraer CVE's relacionados con un determinado software y versión, obteniendo un informe en formato HTML con el resultado y/o exportándolo al informe de pentesting.
+3. **[GooFuzz](https://github.com/m3n0sd0n4ld/GooFuzz):** Herramienta para realizar fuzzing con un enfoque OSINT, consiguiendo enumerar directorios, archivos, subdominios o parámetros sin dejar evidencias en el servidor del objetivo y mediante búsquedas avanzadas en Google (Google Dorking).
+4. **[uDork](https://github.com/m3n0sd0n4ld/uDork):** Script escrito en Bash Scripting que utiliza técnicas avanzadas de búsqueda en Google para obtener información sensible en archivos o directorios, encontrar dispositivos IoT, detectar versiones de aplicaciones web... *(Descontinuada)*.
+5. **[uNominaCracker](https://github.com/m3n0sd0n4ld/uNominaCracker):** Se trata de un script escrito en Python que realiza fuerza bruta en los ficheros ZIP con nóminas de los trabajadores mediante el uso de su DNI.
 
 ---
 
