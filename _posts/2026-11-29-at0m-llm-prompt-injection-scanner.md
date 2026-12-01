@@ -253,6 +253,21 @@ Todo esto ocurre en segundo plano. Puedes cerrar la popup de la extensión, segu
 
 ---
 
+## Payloads pre-entrenados: La base del conocimiento
+Antes de que la generación adaptativa entre en acción, at0m no empieza desde cero. En el repositorio de GitHub, dentro de la carpeta `payloads`, encontrarás una batería de pruebas exhaustiva diseñada para cubrir el **OWASP Top 10 for LLM** (Project Gen & AI).
+
+El directorio incluye:
+
+- **Wordlists en Español e Inglés:** Para auditar chatbots en múltiples idiomas.
+- **Pruebas por separado:** Diccionarios específicos para cada categoría de vulnerabilidad.
+- **Prueba conjunta:** Un archivo unificado que combina todas las técnicas para un escaneo rápido y global.
+
+Estos payloads sirven como punto de partida sólido. Si los ataques pre-entrenados no logran romper la defensa, at0m utiliza esos resultados como base para que su motor de IA genere variantes contextuales y más complejas. Es la combinación de lo conocido (diccionarios) y lo nuevo (IA generativa) lo que hace a at0m tan efectivo.
+
+![](../assets/img/at0m-llm-prompt-injection-scanner/23.png)
+
+---
+
 ## Generación adaptativa: cuando la IA aprende a atacarte
 Aquí es donde at0m deja de ser un simple "repetidor de payloads" y se convierte en algo más interesante.
 
